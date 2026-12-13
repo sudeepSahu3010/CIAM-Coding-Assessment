@@ -23,6 +23,10 @@ public class TaskService {
     public List<TaskResponse> findAll() {
         return repository.findAll().stream().map(TaskResponse::from).toList();
     }
+    
+    public void deleteTask() {
+    	System.out.println("Task is deleted");
+    }
 
     private String normalize(String value) {
         if (value == null || value.isBlank()) return null;

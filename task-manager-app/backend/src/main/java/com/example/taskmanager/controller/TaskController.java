@@ -24,4 +24,9 @@ public class TaskController {
 
     @GetMapping
     public List<TaskResponse> findAll() { return service.findAll(); }
+    
+    @DeleteMapping("delete/{id}")
+    public void deleteTask(@PathVariable Long id) {
+    	service.deleteTask();
+    }
 }
